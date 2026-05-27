@@ -1,0 +1,33 @@
+# Biblioteca Digital — ORM con Sequelize
+
+## Requisitos
+
+- Node.js 18+
+- PostgreSQL 14+
+
+## Instalación
+
+```bash
+npm install
+cp .env.example .env
+npx sequelize-cli db:create
+npx sequelize-cli db:migrate
+npx sequelize-cli db:seed:all
+```
+
+## Estructura
+
+- `models/` — Entidades ORM
+- `migrations/` — Control de versiones del esquema
+- `seeders/` — Datos iniciales de prueba
+- `services/bibliotecaService.js` — Lógica de negocio
+
+## Configuración
+
+| Variable      | Descripción                       | Ejemplo                               |
+| ------------- | --------------------------------- | ------------------------------------- |
+| `DB_HOST`     | Dirección del servidor PostgreSQL | `db.pkyhzpvkbbjivnvdzdrm.supabase.co` |
+| `DB_PORT`     | Puerto de PostgreSQL              | `6543`                                |
+| `DB_NAME`     | Nombre de la base de datos        | `biblioteca-digital`                  |
+| `DB_USER`     | Usuario de PostgreSQL             | `postgres`                            |
+| `DB_PASSWORD` | Contraseña del usuario            | `modafranvi07`                        |
